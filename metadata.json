@@ -1,0 +1,6 @@
+{
+  "name": "FluxConvert",
+  "description": "High-speed video and audio converter with custom mobile and desktop presets, batch processing, live progress tracking, and Google Drive cloud storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
